@@ -17,7 +17,7 @@
 
 Hey, I'm **InterPanic** — a developer who likes turning ideas into working software.
 
-I build websites and landing pages, write Telegram bots and parsers that collect and process data, automate boring routine work, and dig into embedded stuff on **STM32** microcontrollers, including industrial protocols like **Modbus** and **Ethernet**.
+I write Telegram bots and async parsers that collect and process data, automate routine work, and build embedded firmware for **STM32** microcontrollers — including industrial protocols like **Modbus** (RTU / TCP) and **Ethernet**. I also make web interfaces with HTML, CSS and JavaScript.
 
 I care about clean code, clear structure and things that actually work when you run them.
 
@@ -63,22 +63,18 @@ I care about clean code, clear structure and things that actually work when you 
 | | Direction | What it includes |
 |:-:|:--|:--|
 | 🤖 | **Bots & Parsers** | Telegram bots, web scrapers and parsers, data collection and processing, automation scripts |
-| 🌐 | **Web Development** | Landing pages, business card sites, online stores — responsive layouts with HTML, CSS and JavaScript |
+| 🌐 | **Web Development** | Web interfaces and front-ends with HTML, CSS and JavaScript |
 | 🔌 | **Embedded** | Firmware for STM32, working with peripherals, Modbus (RTU / TCP) and Ethernet |
 | 🗄️ | **Databases** | Designing and querying databases with SQL, MySQL and SQLite |
 
 <br />
 
-## 🚀 Featured Projects
+## 🧩 Current Focus
 
-| Project | Description | Stack | Live |
-|:--|:--|:--:|:-:|
-| [**tortsher-demo**](https://github.com/swattt555333/tortsher-demo) | One-page website demo for a coffee & pastry shop | HTML | [↗](https://swattt555333.github.io/tortsher-demo/) |
-| [**candle-shop**](https://github.com/swattt555333/candle-shop) | Candle online store: catalog, cart and checkout | JavaScript | [↗](https://swattt555333.github.io/candle-shop/) |
-| [**build-company**](https://github.com/swattt555333/build-company) | Construction company website: services, portfolio and calculator | HTML | [↗](https://swattt555333.github.io/build-company/) |
-| [**coffee-landing**](https://github.com/swattt555333/coffee-landing) | Coffee shop landing page: menu, reviews and booking form | HTML | [↗](https://swattt555333.github.io/coffee-landing/) |
-| [**saas-landing**](https://github.com/swattt555333/saas-landing) | Landing page for a task-tracking service for small teams | HTML | [↗](https://swattt555333.github.io/saas-landing/) |
-| [**online-course**](https://github.com/swattt555333/online-course) | Landing page for an online Python course | HTML | [↗](https://swattt555333.github.io/online-course/) |
+| | Area | What I'm working on |
+|:-:|:--|:--|
+| 🔌 | **Industrial gateway on STM32** | A Modbus TCP ↔ Modbus RTU gateway: Ethernet on one side, RS-485 on the other, bridging requests between the two protocols |
+| 🤖 | **Async Python parsers & Telegram bots** | Asynchronous scrapers and parsers that collect and process data, and Telegram bots built around them |
 
 <br />
 
